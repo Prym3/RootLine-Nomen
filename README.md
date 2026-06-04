@@ -52,7 +52,14 @@ Both modes include comprehensive preview systems so you can verify changes befor
 
 ### Context Menu Integration
 
-Run the application once to automatically register the Windows Explorer context menu entry. Right-click any file or folder and select "RootLine Nomen".
+The Windows Explorer context menu integration requires the application to be built as a standalone executable. To enable context menu integration:
+
+1. Build the executable using `build.bat` (see Building Executable section)
+2. Run the built executable once to register the context menu entry
+3. Right-click any file or folder in Windows Explorer
+4. Select "RootLine Nomen" from the context menu
+
+**Note**: Context menu registration requires administrator privileges on some systems. If registration fails, run the executable as administrator.
 
 ### Command Line Usage
 
